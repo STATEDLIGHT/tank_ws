@@ -1,0 +1,26 @@
+/**:
+  ros__parameters:
+    broker:
+      host: 192.168.50.1
+      port: 1883
+    bridge:
+      ros2mqtt:
+        # 1. List the ROS topics you want to bridge to MQTT
+        ros_topics:
+          - /cmd_vel
+        # 2. Now, define the settings for each topic listed above
+        /cmd_vel:
+          mqtt_topic: robot/cmd_vel
+
+      mqtt2ros:
+        # 1. List the MQTT topics you want to bridge to ROS
+        mqtt_topics:
+          - robot/encoders
+          - robot/status
+        # 2. Now, define the settings for each topic listed above
+        robot/encoders:
+          ros_topic: /wheel_encoders
+          primitive: true
+        robot/status:
+          ros_topic: /robot_status
+          primitive: true

@@ -1,0 +1,15 @@
+[0.507s] Invoking command in '/home/mat/tank_ws/build/tank_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mat/tank_ws/build/tank_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mat/tank_ws/install/tank_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mat/tank_ws/build/tank_control/build --no-deps symlink_data
+[0.714s] running develop
+[0.853s] running egg_info
+[0.867s] writing tank_control.egg-info/PKG-INFO
+[0.867s] writing dependency_links to tank_control.egg-info/dependency_links.txt
+[0.867s] writing requirements to tank_control.egg-info/requires.txt
+[0.867s] writing top-level names to tank_control.egg-info/top_level.txt
+[0.895s] reading manifest file 'tank_control.egg-info/SOURCES.txt'
+[0.896s] writing manifest file 'tank_control.egg-info/SOURCES.txt'
+[0.910s] running build_ext
+[0.910s] Creating /home/mat/tank_ws/install/tank_control/lib/python3.12/site-packages/tank-control.egg-link (link to .)
+[0.911s] 
+[0.911s] Installed /home/mat/tank_ws/build/tank_control
+[0.911s] running symlink_data
+[0.928s] Invoked command in '/home/mat/tank_ws/build/tank_control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mat/tank_ws/build/tank_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mat/tank_ws/install/tank_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mat/tank_ws/build/tank_control/build --no-deps symlink_data

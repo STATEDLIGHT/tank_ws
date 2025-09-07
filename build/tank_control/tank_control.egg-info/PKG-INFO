@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: tank-control
+Version: 0.0.0
+Summary: Tank robot control package
+Maintainer: Mathew Sefton
+Maintainer-email: matseft@gmail.com
+License: Apache-2.0
