@@ -4,19 +4,17 @@ from launch import LaunchDescription
 from launch_ros.actions import Node
 
 def generate_launch_description():
-
-    # This line finds your 'tank_control' package
+    # Get the package directory
     pkg_dir = get_package_share_directory('tank_control')
-
-    # This line builds the correct path to your config file
-    # It looks for 'config/mqtt_bridge.yaml' inside the package
+    
+    # Path to the config file
     params_file = os.path.join(
         pkg_dir,
         'config',
         'mqtt_bridge.yaml'
     )
-
-    # The node is then given this correct path
+    
+    # MQTT Bridge node
     mqtt_bridge_node = Node(
         package='mqtt_client',
         executable='mqtt_client',
@@ -24,7 +22,16 @@ def generate_launch_description():
         output='screen',
         parameters=[params_file]
     )
-
+    
+    # Twist to JSON converter node - THIS IS THE NEW ADDITION
+    twist_to_json_node = Node(
+        package='tank_control',
+        executable='twist_to_json',
+        name='twist_to_json_converter',
+        output='screen'
+    )
+    
     return LaunchDescription([
-        mqtt_bridge_node
+        mqtt_bridge_node,      # First node
+        twist_to_json_node     # Second node - THIS IS NEW
     ])
