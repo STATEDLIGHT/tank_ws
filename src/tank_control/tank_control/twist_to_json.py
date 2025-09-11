@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import rclpy
 from rclpy.node import Node
+from rclpy.qos import qos_profile_sensor_data
 from geometry_msgs.msg import Twist
 from std_msgs.msg import String
 import json
@@ -17,11 +18,11 @@ class TwistToJsonConverter(Node):
             10
         )
         
-        # Publish JSON strings
+        # Publish JSON strings with sensor data QoS (best effort, volatile)
         self.json_pub = self.create_publisher(
             String,
             '/cmd_vel_json',
-            10
+            qos_profile_sensor_data
         )
         
         self.get_logger().info('Twist to JSON converter started')
